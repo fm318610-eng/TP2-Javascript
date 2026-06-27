@@ -8,7 +8,7 @@ Según el resultado, de 0 a 22, le corresponderá una letra de las siguientes:  
 Si lo introducido no es un número deberá indicarse con un alert y volver a preguntar.
 Deberá de repetirse el proceso hasta que el usuario pulse «cancelar».
 */
-
+const letras = 'TRWAGMYFPDXBNJZSQVHLCKE'
 while(true){
     let documento = prompt('Ingrese su documento');
     let numDocumento = parseInt(documento);
@@ -21,10 +21,10 @@ while(true){
         alert('El número ingresado no está dentro del rango. Intentalo otra vez');
     }
     else{
-        break;
+        let resto = (numDocumento % 23);
+        let lugar = letras.charAt(resto);
+        alert('Tu numero de DNI es: ' + numDocumento + ' la letra correspindiente al lugar es: ' + lugar);
     }
     
 }
 
-let resto = (numDocumento % 23);
-const letras = 'TRWAG'
